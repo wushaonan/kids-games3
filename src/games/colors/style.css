@@ -1,0 +1,38 @@
+.colors-screen {
+  --game-bg: #fff0da;
+}
+
+.colors-stage {
+  grid-template-columns: repeat(2, minmax(120px, 220px));
+  gap: clamp(18px, 4vw, 34px);
+}
+
+.color-bubble {
+  width: clamp(132px, 28vw, 220px);
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: 999px;
+  background: var(--bubble-color);
+  box-shadow:
+    inset -18px -24px 0 rgba(0, 0, 0, 0.1),
+    inset 14px 16px 0 rgba(255, 255, 255, 0.32),
+    0 14px 0 rgba(47, 42, 35, 0.14);
+  position: relative;
+  touch-action: manipulation;
+}
+
+.bubble-shine {
+  position: absolute;
+  top: 22%;
+  left: 24%;
+  width: 28%;
+  aspect-ratio: 1;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.58);
+}
+
+@media (orientation: landscape) {
+  .colors-stage {
+    grid-template-columns: repeat(4, minmax(110px, 190px));
+  }
+}

@@ -1,0 +1,36 @@
+.animals-screen {
+  --game-bg: #eef9df;
+}
+
+.animals-stage {
+  grid-template-columns: repeat(3, minmax(110px, 180px));
+  gap: clamp(14px, 3vw, 26px);
+}
+
+.animal-card {
+  width: clamp(112px, 23vw, 176px);
+  aspect-ratio: 1;
+  padding: clamp(12px, 3vw, 22px);
+}
+
+.animal-card__icon {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.animal-card.is-singing {
+  animation: bounce-once 360ms ease-out;
+}
+
+@media (max-width: 680px) {
+  .animals-stage {
+    grid-template-columns: repeat(2, minmax(110px, 170px));
+  }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .animals-stage {
+    grid-template-columns: repeat(6, minmax(92px, 140px));
+  }
+}

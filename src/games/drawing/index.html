@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffeaf4" />
+    <title>涂鸦小画家</title>
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <main class="game-screen drawing-screen" aria-labelledby="gameTitle">
+      <header class="game-topbar drawing-topbar">
+        <a class="home-button" href="../../../index.html" aria-label="回到大厅" id="homeButton"></a>
+        <h1 id="gameTitle" class="game-title">涂鸦小画家</h1>
+        <button class="round-button" type="button" aria-label="清空画布" id="clearButton"></button>
+      </header>
+      <section class="drawing-board" aria-label="涂鸦画板">
+        <canvas id="canvas" aria-label="手指画布"></canvas>
+        <div class="color-dots" id="colorDots" aria-label="颜色选择"></div>
+      </section>
+    </main>
+  </body>
+</html>
